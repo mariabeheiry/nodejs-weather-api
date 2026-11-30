@@ -1,25 +1,43 @@
-# How to Run
+# Weather App
 
-Install the dependencies:
+A Node.js weather application that retrieves a country's coordinates and current temperature using the Mapbox Geocoding API and Open-Meteo API.
+
+## How to Run
+
+### 1. Install Dependencies
 
 ```bash
 npm install
 ```
 
-Create a `.env` file by copying `.env.example`, then add your Mapbox token:
+### 2. Configure Environment Variables
+
+Create a `.env` file in the project root and add your Mapbox access token:
 
 ```env
-MAPBOX_TOKEN=your_actual_mapbox_token
+MAPBOX_TOKEN=your_mapbox_token
 ```
 
-Run the application with a country name:
+### 3. Start the Server
 
 ```bash
-node index.js Egypt
+node server.js
 ```
 
-For a country name with spaces, use quotation marks:
+The server will run on:
 
-```bash
-node index.js "United States"
+```text
+http://localhost:3000
 ```
+
+### 4. Use the Application
+
+Open `http://localhost:3000` in your browser.
+
+Enter a country name and click **Get Weather** to view its:
+
+- Latitude
+- Longitude
+- Current temperature
+
+The application also handles invalid country names and connection errors.
